@@ -54,7 +54,6 @@ mdp_drv_mt6893.ko
 trace_mmstat.ko
 mediatek_static_power.ko
 Upower.ko
-zsmalloc.ko
 mtk_battery_oc_throttling.ko
 mtk_low_battery_throttling.ko
 mtk_dynamic_loading_throttling.ko
