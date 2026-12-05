@@ -141,6 +141,10 @@ mtk_low_battery_throttling.ko
 pmic_lbat_service.ko
 pmic_lvsys_notify.ko
 mt6577_auxadc.ko
+mca_sysfs.ko
+mca_event.ko
+mca_log.ko
+bq28z610.ko
 mt6359p_battery.ko
 mtk_battery_manager.ko
 mtk_dynamic_loading_throttling.ko
