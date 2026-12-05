@@ -76,6 +76,7 @@ mt6360-regulator.ko
 wl2866d.ko
 mt6359p-accdet.ko
 teeperf.ko
+isee.ko
 mtk_dramc.ko
 mtk-dvfsrc.ko
 mtk-dvfsrc-regulator.ko
