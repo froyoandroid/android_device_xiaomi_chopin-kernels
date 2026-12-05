@@ -108,13 +108,13 @@ mtk_perf_ioctl.ko
 powerhal_cpu_ctrl.ko
 touch_boost.ko
 mtk_ioctl_touch_boost.ko
+nt36672c_spi.ko
 mtk_ioctl_powerhal.ko
 mtk_fpsgo.ko
 frs.ko
 adsp.ko
 adsp-v1.ko
 audio_ipi.ko
-snd-soc-aw882xx.ko
 mtk-btcvsd.ko
 mtk-sp-spk-amp.ko
 snd-soc-mtk-common.ko
