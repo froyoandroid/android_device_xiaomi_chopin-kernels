@@ -156,3 +156,5 @@ st21nfc.ko
 st54spi.ko
 mtk-pwm.ko
 mtk_irtx_pwm.ko
+gf_spi_tee.ko
+fpc1022_tee.ko
