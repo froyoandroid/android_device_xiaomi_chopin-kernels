@@ -176,6 +176,7 @@ mtk_pep20.ko
 mtk_pep.ko
 rt_pd_manager.ko
 pd_cp_manager.ko
+cp_qc30.ko
 arm_dsu_pmu.ko
 uload_ind.ko
 load_track.ko

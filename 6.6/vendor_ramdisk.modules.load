@@ -171,6 +171,7 @@ mtk_pep20.ko
 mtk_pep.ko
 rt_pd_manager.ko
 pd_cp_manager.ko
+cp_qc30.ko
 mtk_slbc.ko
 slbc_mt6893.ko
 mmsram.ko
