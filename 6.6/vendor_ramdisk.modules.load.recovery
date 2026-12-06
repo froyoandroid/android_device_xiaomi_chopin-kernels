@@ -177,6 +177,7 @@ mtk_pep.ko
 rt_pd_manager.ko
 pd_cp_manager.ko
 cp_qc30.ko
+xm_thermal_message.ko
 arm_dsu_pmu.ko
 uload_ind.ko
 load_track.ko
