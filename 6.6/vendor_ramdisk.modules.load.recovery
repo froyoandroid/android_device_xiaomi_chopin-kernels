@@ -157,6 +157,7 @@ adapter_class.ko
 charger_class.ko
 mtk_charger_algorithm_class.ko
 mt6360_pmu_chg.ko
+bq2597x_charger.ko
 pd_dbg_info.ko
 tcpc_class.ko
 tcpc_mt6360.ko
