@@ -151,3 +151,4 @@ mtk-lpm-dbg-mt6893-legacy.ko
 widevine_driver.ko
 apu_top.ko
 apusys.ko
+aw8697_haptic.ko
