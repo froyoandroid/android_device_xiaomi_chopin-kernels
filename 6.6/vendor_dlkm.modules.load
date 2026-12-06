@@ -10,6 +10,7 @@ sspm.ko
 fhctl.ko
 nvmem-mt635x-efuse.ko
 mt6359p-accdet.ko
+et7480.ko
 mtk-dvfsrc-helper.ko
 mtk-dvfsrc-devfreq.ko
 mtk-dvfsrc-start.ko
@@ -121,6 +122,12 @@ snd-soc-mt6885-afe.ko
 snd-soc-mt6359.ko
 snd-soc-audiodsp-common.ko
 mtk-soc-offload-common.ko
+cs_dsp.ko
+snd-soc-wm-adsp.ko
+snd-soc-cs35l41-lib.ko
+snd-soc-cs35l41.ko
+snd-soc-cs35l41-i2c.ko
+snd-soc-simple-mux.ko
 mt6885-mt6359p.ko
 mainaf.ko
 main2af.ko
