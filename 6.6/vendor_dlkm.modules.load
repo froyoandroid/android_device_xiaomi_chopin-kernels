@@ -108,6 +108,7 @@ mtk_perf_ioctl.ko
 powerhal_cpu_ctrl.ko
 touch_boost.ko
 mtk_ioctl_touch_boost.ko
+xiaomi_touch.ko
 nt36672c_spi.ko
 mtk_ioctl_powerhal.ko
 mtk_fpsgo.ko

@@ -135,6 +135,7 @@ panel-k10a-dsc-vdo.ko
 mtk-afe-external.ko
 mediatek-drm.ko
 cmdq_helper_inf.ko
+xiaomi_touch.ko
 nt36672c_spi.ko
 mtk_battery_oc_throttling.ko
 mtk_low_battery_throttling.ko
