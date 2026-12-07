@@ -118,6 +118,9 @@ adsp-v1.ko
 audio_ipi.ko
 mtk-btcvsd.ko
 mtk-sp-spk-amp.ko
+mtk-scp-ultra.ko
+snd-soc-mtk-scp-ultra.ko
+elliptic_driver.ko
 snd-soc-mtk-common.ko
 snd-soc-mt6885-afe.ko
 snd-soc-mt6359.ko
