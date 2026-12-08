@@ -157,6 +157,7 @@ mtk_dynamic_loading_throttling.ko
 xhci-mtk-hcd-v2.ko
 mtu3.ko
 mux_switch.ko
+et7480.ko
 fusb304.ko
 ptn36241g.ko
 mt6360_pmu_chg.ko
