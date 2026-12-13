@@ -16,6 +16,7 @@ sspm.ko
 fhctl.ko
 nvmem-mt635x-efuse.ko
 mt6359p-accdet.ko
+et7480.ko
 mtk-dvfsrc-helper.ko
 mtk-dvfsrc-devfreq.ko
 mtk-dvfsrc-start.ko

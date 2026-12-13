@@ -194,6 +194,7 @@ mt6360_pmu_chg.ko
 pd_dbg_info.ko
 tcpc_class.ko
 tcpc_mt6360.ko
+et7480.ko
 mtk_chg_type_det.ko
 mtk_pd_adapter.ko
 extcon-mtk-usb.ko
