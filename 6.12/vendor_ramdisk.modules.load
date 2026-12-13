@@ -199,4 +199,5 @@ xm_thermal_message.ko
 mtk_slbc.ko
 slbc_mt6893.ko
 mmsram.ko
+gf_spi_tee.ko
 
