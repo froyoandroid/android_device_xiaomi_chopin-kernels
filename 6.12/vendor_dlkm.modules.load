@@ -135,9 +135,10 @@ frs.ko
 adsp.ko
 adsp-v1.ko
 audio_ipi.ko
-# chopin: 2x Cirrus CS35L41 on i2c6 (upstream ASoC driver). cs_dsp and snd-soc-wm-adsp are its Kconfig deps.
-# Enabled and packaged for mt6893 in kernel_device_modules; the DT uses the
-# upstream binding.
+# chopin: 2x Cirrus CS35L41 on i2c6 (upstream ASoC driver). cs_dsp and
+# snd-soc-wm-adsp (kernel tree) are its Kconfig deps. The codec, library and
+# i2c modules are built from kernel_device_modules sound/soc/codecs/cs35l41
+# to read cirrus,subsystem-id from DT; the DT uses the upstream binding.
 cs_dsp.ko
 snd-soc-wm-adsp.ko
 snd-soc-cs35l41-lib.ko
