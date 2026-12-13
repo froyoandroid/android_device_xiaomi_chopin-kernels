@@ -189,3 +189,5 @@ apusys.ko
 # chopin board modules
 xiaomi_touch.ko
 nt36672c_spi.ko
+st21nfc.ko
+st54spi.ko
