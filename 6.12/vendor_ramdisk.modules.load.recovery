@@ -163,6 +163,9 @@ leds-lm36273.ko
 panel-k10a-dsc-vdo.ko
 mtk-afe-external.ko
 mediatek-drm.ko
+# chopin: Xiaomi touch feature core, a ko_dep of nt36672c_spi. Normal boot
+# loads it from vendor_dlkm, like nt36672c_spi.
+xiaomi_touch.ko
 # chopin: Novatek NT36672C SPI touch for the touch-driven recovery UI.
 # ko_deps mtk_disp_notify, mtk_panel_ext, mediatek-drm and
 # the spi-mt65xx controller are loaded above. Normal boot loads it from
@@ -175,6 +178,9 @@ mtk_low_battery_throttling.ko
 pmic_lbat_service.ko
 pmic_lvsys_notify.ko
 mt6577_auxadc.ko
+mca_sysfs.ko
+mca_event.ko
+mca_log.ko
 mt6359p_battery.ko
 mtk_battery_manager.ko
 mtk_dynamic_loading_throttling.ko
@@ -201,6 +207,7 @@ mtk_pd_charging.ko
 mtk_pep20.ko
 mtk_pep.ko
 rt_pd_manager.ko
+xm_thermal_message.ko
 arm_dsu_pmu.ko
 uload_ind.ko
 load_track.ko
