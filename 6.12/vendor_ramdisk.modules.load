@@ -195,6 +195,7 @@ mtk_pd_charging.ko
 mtk_pep20.ko
 mtk_pep.ko
 rt_pd_manager.ko
+xm_thermal_message.ko
 mtk_slbc.ko
 slbc_mt6893.ko
 mmsram.ko
