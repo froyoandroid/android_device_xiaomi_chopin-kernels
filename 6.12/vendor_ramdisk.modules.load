@@ -166,6 +166,9 @@ cmdq_helper_inf.ko
 pmic_lbat_service.ko
 pmic_lvsys_notify.ko
 mt6577_auxadc.ko
+mca_sysfs.ko
+mca_event.ko
+mca_log.ko
 mt6359p_battery.ko
 mtk_battery_manager.ko
 xhci-mtk-hcd-v2.ko
