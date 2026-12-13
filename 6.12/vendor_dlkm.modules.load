@@ -187,4 +187,5 @@ apu_top.ko
 apusys.ko
 
 # chopin board modules
+xiaomi_touch.ko
 nt36672c_spi.ko
