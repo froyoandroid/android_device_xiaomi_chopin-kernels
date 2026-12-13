@@ -68,7 +68,7 @@ mtk_bp_thl.ko
 mtk_md_power_throttling.ko
 mtk_pbm.ko
 mtk_peak_power_budget.ko
-mtk_mdpm_v1.ko
+mtk_mdpm.ko
 mtk_ppm_v3.ko
 CPU_DVFS.ko
 mediatek_eem.ko
@@ -172,8 +172,8 @@ mtk_cm_mgr.ko
 mtk_cm_mgr_mt6893.ko
 mtk-vcu.ko
 mtk-vcodec-common.ko
-mtk-vcodec-dec-v2.ko
-mtk-vcodec-enc-v2.ko
+mtk-vcodec-dec.ko
+mtk-vcodec-enc.ko
 mtk_jpeg.ko
 jpeg-driver.ko
 clk-disable-unused.ko

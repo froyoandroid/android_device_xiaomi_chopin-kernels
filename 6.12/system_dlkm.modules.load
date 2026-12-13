@@ -64,7 +64,7 @@ hidp.ko
 l2tp_core.ko
 l2tp_ppp.ko
 tipc.ko
-diag.ko
+tipc_diag.ko
 rfkill.ko
 9pnet.ko
 9pnet_fd.ko
