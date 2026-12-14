@@ -5,19 +5,22 @@
 # the module suffix inside a comment.
 
 bootprof.ko
-monitor_hang.ko
-mtk_printk_ctrl.ko
-irq-dbg.ko
-log_store.ko
 # chopin: MTK AEE core for the stock debug path (stock 4.14 builds AEE, IPANIC
 # and the RAM console in). The mrdump module carries mboot_params (reads the LK
 # /chosen ram_console), ipanic and the mrdump hooks LK expects; aee_aed exports
 # aee_kernel_exception_api_func, which every MTK module calling
 # aee_kernel_exception() links against (include/mt-plat/aee.h: always for
 # modules), smpu among them. Hang detect needs the aee userspace kicker
-# and is not loaded.
+# and is not loaded. mrdump and aee_aed load before monitor_hang: monitor_hang imports
+# aee_rr_rec_hang_detect_timeout_count, mrdump_regist_hang_bt, mrdump_common_die
+# and mrdump_mini_add_hang_raw, and its insmod fails (first-stage panic) when
+# they are not resolved yet.
 mrdump.ko
 aee_aed.ko
+monitor_hang.ko
+mtk_printk_ctrl.ko
+irq-dbg.ko
+log_store.ko
 nvmem_mtk-devinfo.ko
 mtk_wdt.ko
 sec-rng.ko
