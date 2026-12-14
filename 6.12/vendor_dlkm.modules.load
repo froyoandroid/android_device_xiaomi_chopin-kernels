@@ -74,6 +74,7 @@ mtk_ppm_v3.ko
 CPU_DVFS.ko
 mediatek_eem.ko
 camera_mem.ko
+rps_perf.ko
 ccmni.ko
 usb_boost.ko
 c2k_usb.ko

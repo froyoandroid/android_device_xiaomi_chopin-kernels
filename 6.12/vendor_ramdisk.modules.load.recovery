@@ -85,6 +85,7 @@ kfifo_buf.ko
 industrialio-triggered-buffer.ko
 mt6360-adc.ko
 mtk-spmi-pmic.ko
+mtk-spmi-pmic-debug.ko
 spmi-mtk-pmif.ko
 mt6359p-regulator.ko
 mtk-extbuck-debug.ko
