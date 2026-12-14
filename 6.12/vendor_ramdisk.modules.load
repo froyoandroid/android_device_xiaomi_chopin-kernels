@@ -98,7 +98,6 @@ mt6360-regulator.ko
 # chopin: Willsemi WL2866D camera LDOs (wl2866d1 i2c7, wl2866d2 i2c9).
 wl2866d.ko
 teeperf.ko
-mcDrvModule.ko
 isee.ko
 mtk_dramc.ko
 mtk-dvfsrc.ko
