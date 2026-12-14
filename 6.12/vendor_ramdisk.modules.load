@@ -20,6 +20,10 @@ aee_aed.ko
 monitor_hang.ko
 mtk_printk_ctrl.ko
 irq-dbg.ko
+# chopin: irq_monitor exports irq_mon_aee_callback_register, which
+# mtk-cmdq-drv-ext, mediatek-drm and mtu3 import on this userdebug
+# kernel; without it they fail with "Unknown symbol" in first stage.
+irq_monitor.ko
 log_store.ko
 nvmem_mtk-devinfo.ko
 mtk_wdt.ko
