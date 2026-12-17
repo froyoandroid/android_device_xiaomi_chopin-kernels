@@ -116,9 +116,6 @@ ufs-mediatek-mod.ko
 ufs-mediatek-dbg.ko
 blocktag.ko
 cqhci.ko
-mtk-mmc-dbg.ko
-mtk-mmc.ko
-mtk-mmc-wp.ko
 mtk-pmic-keys.ko
 mtk-kpd.ko
 i2c-mt65xx.ko
