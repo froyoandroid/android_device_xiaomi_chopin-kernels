@@ -24,9 +24,9 @@ mtk_gpu_hal.ko
 mtk_gpufreq_wrapper_legacy.ko
 mtk_gpufreq_mt6893.ko
 ged.ko
-mali_prot_alloc_mt6893_r49.ko
-mali_mgm_mt6893_r49.ko
-mali_kbase_mt6893_r49.ko
+mali_prot_alloc_mt6893_r56.ko
+mali_mgm_mt6893_r56.ko
+mali_kbase_mt6893_r56.ko
 mtk_gpu_qos.ko
 mtk_eem.ko
 thermal_monitor.ko
