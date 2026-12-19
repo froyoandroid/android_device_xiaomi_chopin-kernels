@@ -148,6 +148,9 @@ snd-soc-cs35l41-i2c.ko
 mtk-btcvsd.ko
 mtk-sp-spk-amp.ko
 snd-soc-mtk-common.ko
+mtk-scp-ultra.ko
+snd-soc-mtk-scp-ultra.ko
+elliptic_driver.ko
 snd-soc-mt6885-afe.ko
 snd-soc-mt6359.ko
 snd-soc-audiodsp-common.ko
