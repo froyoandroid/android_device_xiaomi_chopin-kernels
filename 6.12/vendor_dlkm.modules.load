@@ -199,3 +199,5 @@ nt36672c_spi.ko
 aw8697_haptic.ko
 st21nfc.ko
 st54spi.ko
+mtk-pwm.ko
+mtk_irtx_pwm.ko
