@@ -7,10 +7,6 @@
 bootprof.ko
 mtk_printk_ctrl.ko
 irq-dbg.ko
-# chopin: irq_monitor exports irq_mon_aee_callback_register, which
-# mtk-cmdq-drv-ext, mediatek-drm and mtu3 import on this userdebug
-# kernel; without it they fail with "Unknown symbol" in first stage.
-irq_monitor.ko
 log_store.ko
 # chopin: MTK AEE core for the stock debug path (stock 4.14 builds AEE, IPANIC
 # and the RAM console in). The mrdump module carries mboot_params (reads the LK
