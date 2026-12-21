@@ -142,6 +142,7 @@ iommu_secure.ko
 iommu_debug.ko
 iommu_test.ko
 system_heap.ko
+irq_monitor.ko
 mtk-cmdq-drv-ext.ko
 cmdq-platform-mt6893.ko
 pwm-mtk-disp.ko
