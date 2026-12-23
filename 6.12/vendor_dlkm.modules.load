@@ -136,17 +136,12 @@ frs.ko
 adsp.ko
 adsp-v1.ko
 audio_ipi.ko
-# chopin: 2x Cirrus CS35L41 on i2c6 (upstream ASoC driver). cs_dsp and
-# snd-soc-wm-adsp (kernel tree) are its Kconfig deps. The codec, library and
-# i2c modules are built from kernel_device_modules sound/soc/codecs/cs35l41
-# to read cirrus,subsystem-id from DT; the DT uses the upstream binding.
-cs_dsp.ko
-snd-soc-wm-adsp.ko
-snd-soc-cs35l41-lib.ko
-snd-soc-cs35l41.ko
-snd-soc-cs35l41-i2c.ko
 mtk-btcvsd.ko
 mtk-sp-spk-amp.ko
+# chopin: 2x Cirrus CS35L41 on i2c6, the Xiaomi driver with its own wm_adsp
+# copy (kernel_device_modules sound/soc/codecs/cs35l41). After
+# mtk-sp-spk-amp: it calls mtk_spk_set_type().
+snd-soc-cs35l41-xiaomi.ko
 snd-soc-mtk-common.ko
 mtk-scp-ultra.ko
 snd-soc-mtk-scp-ultra.ko
