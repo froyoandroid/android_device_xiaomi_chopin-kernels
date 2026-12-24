@@ -89,6 +89,10 @@ imgsensor_isp6s.ko
 camera_eeprom.ko
 cam_qos.ko
 mcupm.ko
+mtk-lpm-legacy.ko
+mtk-lpm-dbg-common-v1-legacy.ko
+mtk-lpm-plat-v1-legacy.ko
+mtk-lpm-dbg-mt6893-legacy.ko
 camera_wpe_isp6s.ko
 mtk_qos.ko
 ccci_util_lib.ko
@@ -182,7 +186,6 @@ mtk_disp_sec.ko
 mtk-pm-domain-disable-unused.ko
 sec.ko
 mtk_cpu_power_throttling.ko
-mtk-lpm-dbg-mt6893-legacy.ko
 widevine_driver.ko
 mtk_apu_power_throttling.ko
 apu_top.ko

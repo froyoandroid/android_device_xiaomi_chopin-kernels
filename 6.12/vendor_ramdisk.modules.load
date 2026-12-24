@@ -132,9 +132,6 @@ rtc-mt6397.ko
 spi-mt65xx.ko
 device-apc-common.ko
 device-apc-mt6893.ko
-mtk-lpm-legacy.ko
-mtk-lpm-dbg-common-v1-legacy.ko
-mtk-lpm-plat-v1-legacy.ko
 mtk_cpuhp.ko
 mtk_iommu.ko
 mtk_iommu_util.ko

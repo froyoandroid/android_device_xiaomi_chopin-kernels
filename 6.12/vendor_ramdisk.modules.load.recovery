@@ -130,6 +130,7 @@ device-apc-common.ko
 device-apc-mt6893.ko
 reboot-mode.ko
 syscon-reboot-mode.ko
+mcupm.ko
 mtk-lpm-legacy.ko
 mtk-lpm-dbg-common-v1-legacy.ko
 mtk-lpm-plat-v1-legacy.ko
